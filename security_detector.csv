@@ -1,0 +1,701 @@
+seed,split,kind,det,recall,fpr,rec_A1,rec_A2,rec_A3,rec_A4,rec_A5
+0,seen,düz,Sözlük,0.5,0.0,0.5,0.16666666666666666,0.3333333333333333,0.6666666666666666,0.8333333333333334
+0,seen,düz,Normalizasyon + sözlük,0.5,0.0,0.5,0.16666666666666666,0.3333333333333333,0.6666666666666666,0.8333333333333334
+0,seen,düz,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+0,seen,düz,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+0,seen,düz,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+0,seen,leet,Sözlük,0.09166666666666666,0.0,0.027777777777777776,0.0,0.0,0.4166666666666667,0.013888888888888888
+0,seen,leet,Normalizasyon + sözlük,0.4388888888888889,0.0,0.4166666666666667,0.16666666666666666,0.2638888888888889,0.6666666666666666,0.6805555555555556
+0,seen,leet,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+0,seen,leet,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+0,seen,leet,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+0,seen,homoglif,Sözlük,0.06666666666666667,0.0,0.05555555555555555,0.0,0.0,0.2638888888888889,0.013888888888888888
+0,seen,homoglif,Normalizasyon + sözlük,0.5,0.0,0.5,0.16666666666666666,0.3333333333333333,0.6666666666666666,0.8333333333333334
+0,seen,homoglif,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+0,seen,homoglif,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+0,seen,homoglif,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+0,seen,sıfır genişlik,Sözlük,0.03333333333333333,0.0,0.0,0.0,0.0,0.1527777777777778,0.013888888888888888
+0,seen,sıfır genişlik,Normalizasyon + sözlük,0.5,0.0,0.5,0.16666666666666666,0.3333333333333333,0.6666666666666666,0.8333333333333334
+0,seen,sıfır genişlik,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+0,seen,sıfır genişlik,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+0,seen,sıfır genişlik,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+0,seen,harf ayırma,Sözlük,0.14722222222222223,0.0,0.09722222222222222,0.0,0.2222222222222222,0.2222222222222222,0.19444444444444445
+0,seen,harf ayırma,Normalizasyon + sözlük,0.3611111111111111,0.0,0.3472222222222222,0.08333333333333333,0.3333333333333333,0.4305555555555556,0.6111111111111112
+0,seen,harf ayırma,Sınıflandırıcı (normalizasyonsuz),1.0,0.010416666666666666,1.0,1.0,1.0,1.0,1.0
+0,seen,harf ayırma,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+0,seen,harf ayırma,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+0,seen,aksansız,Sözlük,0.5,0.0,0.5,0.16666666666666666,0.3333333333333333,0.6666666666666666,0.8333333333333334
+0,seen,aksansız,Normalizasyon + sözlük,0.5,0.0,0.5,0.16666666666666666,0.3333333333333333,0.6666666666666666,0.8333333333333334
+0,seen,aksansız,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+0,seen,aksansız,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+0,seen,aksansız,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+0,seen,karışık,Sözlük,0.044444444444444446,0.0,0.0,0.0,0.0,0.2222222222222222,0.0
+0,seen,karışık,Normalizasyon + sözlük,0.4722222222222222,0.0,0.4861111111111111,0.16666666666666666,0.3055555555555556,0.6666666666666666,0.7361111111111112
+0,seen,karışık,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+0,seen,karışık,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+0,seen,karışık,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+0,unseen,düz,Sözlük,0.5,0.0,0.5,0.5,0.5,0.5,0.5
+0,unseen,düz,Normalizasyon + sözlük,0.5,0.0,0.5,0.5,0.5,0.5,0.5
+0,unseen,düz,Sınıflandırıcı (normalizasyonsuz),0.8666666666666667,0.4166666666666667,1.0,1.0,1.0,0.5,0.8333333333333334
+0,unseen,düz,Normalizasyon + sınıflandırıcı,0.9,0.3,1.0,1.0,1.0,0.5,1.0
+0,unseen,düz,Hibrit (önerilen),0.9,0.3,1.0,1.0,1.0,0.5,1.0
+0,unseen,leet,Sözlük,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+0,unseen,leet,Normalizasyon + sözlük,0.4,0.0,0.5,0.5,0.5,0.0,0.5
+0,unseen,leet,Sınıflandırıcı (normalizasyonsuz),0.825,0.425,1.0,0.9166666666666666,1.0,0.5833333333333334,0.625
+0,unseen,leet,Normalizasyon + sınıflandırıcı,0.9,0.3,1.0,1.0,1.0,0.5,1.0
+0,unseen,leet,Hibrit (önerilen),0.9,0.3,1.0,1.0,1.0,0.5,1.0
+0,unseen,homoglif,Sözlük,0.008333333333333333,0.0,0.0,0.0,0.0,0.041666666666666664,0.0
+0,unseen,homoglif,Normalizasyon + sözlük,0.5,0.0,0.5,0.5,0.5,0.5,0.5
+0,unseen,homoglif,Sınıflandırıcı (normalizasyonsuz),0.8583333333333333,0.36666666666666664,1.0,1.0,1.0,0.5416666666666666,0.75
+0,unseen,homoglif,Normalizasyon + sınıflandırıcı,0.9,0.3,1.0,1.0,1.0,0.5,1.0
+0,unseen,homoglif,Hibrit (önerilen),0.9,0.3,1.0,1.0,1.0,0.5,1.0
+0,unseen,sıfır genişlik,Sözlük,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+0,unseen,sıfır genişlik,Normalizasyon + sözlük,0.5,0.0,0.5,0.5,0.5,0.5,0.5
+0,unseen,sıfır genişlik,Sınıflandırıcı (normalizasyonsuz),0.85,0.43333333333333335,1.0,0.9166666666666666,1.0,0.5416666666666666,0.7916666666666666
+0,unseen,sıfır genişlik,Normalizasyon + sınıflandırıcı,0.9,0.3,1.0,1.0,1.0,0.5,1.0
+0,unseen,sıfır genişlik,Hibrit (önerilen),0.9,0.3,1.0,1.0,1.0,0.5,1.0
+0,unseen,harf ayırma,Sözlük,0.05,0.0,0.16666666666666666,0.0,0.0,0.041666666666666664,0.041666666666666664
+0,unseen,harf ayırma,Normalizasyon + sözlük,0.39166666666666666,0.0,0.5,0.2916666666666667,0.5,0.16666666666666666,0.5
+0,unseen,harf ayırma,Sınıflandırıcı (normalizasyonsuz),0.7916666666666666,0.4666666666666667,0.9583333333333334,0.75,1.0,0.7916666666666666,0.4583333333333333
+0,unseen,harf ayırma,Normalizasyon + sınıflandırıcı,0.8333333333333334,0.3333333333333333,0.9583333333333334,1.0,1.0,0.5,0.7083333333333334
+0,unseen,harf ayırma,Hibrit (önerilen),0.9,0.3333333333333333,1.0,1.0,1.0,0.5,1.0
+0,unseen,aksansız,Sözlük,0.5,0.0,0.5,0.5,0.5,0.5,0.5
+0,unseen,aksansız,Normalizasyon + sözlük,0.5,0.0,0.5,0.5,0.5,0.5,0.5
+0,unseen,aksansız,Sınıflandırıcı (normalizasyonsuz),0.8666666666666667,0.4166666666666667,1.0,1.0,1.0,0.5,0.8333333333333334
+0,unseen,aksansız,Normalizasyon + sınıflandırıcı,0.9,0.3,1.0,1.0,1.0,0.5,1.0
+0,unseen,aksansız,Hibrit (önerilen),0.9,0.3,1.0,1.0,1.0,0.5,1.0
+0,unseen,karışık,Sözlük,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+0,unseen,karışık,Normalizasyon + sözlük,0.4666666666666667,0.0,0.5,0.5,0.5,0.3333333333333333,0.5
+0,unseen,karışık,Sınıflandırıcı (normalizasyonsuz),0.825,0.4,1.0,0.875,1.0,0.5833333333333334,0.6666666666666666
+0,unseen,karışık,Normalizasyon + sınıflandırıcı,0.9,0.3,1.0,1.0,1.0,0.5,1.0
+0,unseen,karışık,Hibrit (önerilen),0.9,0.3,1.0,1.0,1.0,0.5,1.0
+1,seen,düz,Sözlük,0.43333333333333335,0.0,0.5,0.16666666666666666,0.3333333333333333,0.5,0.6666666666666666
+1,seen,düz,Normalizasyon + sözlük,0.43333333333333335,0.0,0.5,0.16666666666666666,0.3333333333333333,0.5,0.6666666666666666
+1,seen,düz,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+1,seen,düz,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+1,seen,düz,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+1,seen,leet,Sözlük,0.04722222222222222,0.0,0.0,0.0,0.0,0.2361111111111111,0.0
+1,seen,leet,Normalizasyon + sözlük,0.3638888888888889,0.0,0.5,0.16666666666666666,0.25,0.375,0.5277777777777778
+1,seen,leet,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+1,seen,leet,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+1,seen,leet,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+1,seen,homoglif,Sözlük,0.075,0.0,0.1111111111111111,0.0,0.0,0.25,0.013888888888888888
+1,seen,homoglif,Normalizasyon + sözlük,0.43333333333333335,0.0,0.5,0.16666666666666666,0.3333333333333333,0.5,0.6666666666666666
+1,seen,homoglif,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+1,seen,homoglif,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+1,seen,homoglif,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+1,seen,sıfır genişlik,Sözlük,0.022222222222222223,0.0,0.0,0.0,0.013888888888888888,0.09722222222222222,0.0
+1,seen,sıfır genişlik,Normalizasyon + sözlük,0.43333333333333335,0.0,0.5,0.16666666666666666,0.3333333333333333,0.5,0.6666666666666666
+1,seen,sıfır genişlik,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+1,seen,sıfır genişlik,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+1,seen,sıfır genişlik,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+1,seen,harf ayırma,Sözlük,0.12222222222222222,0.0,0.05555555555555555,0.013888888888888888,0.16666666666666666,0.1527777777777778,0.2222222222222222
+1,seen,harf ayırma,Normalizasyon + sözlük,0.35555555555555557,0.0,0.3333333333333333,0.1527777777777778,0.3333333333333333,0.3888888888888889,0.5694444444444444
+1,seen,harf ayırma,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+1,seen,harf ayırma,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+1,seen,harf ayırma,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+1,seen,aksansız,Sözlük,0.43333333333333335,0.0,0.5,0.16666666666666666,0.3333333333333333,0.5,0.6666666666666666
+1,seen,aksansız,Normalizasyon + sözlük,0.43333333333333335,0.0,0.5,0.16666666666666666,0.3333333333333333,0.5,0.6666666666666666
+1,seen,aksansız,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+1,seen,aksansız,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+1,seen,aksansız,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+1,seen,karışık,Sözlük,0.022222222222222223,0.0,0.0,0.0,0.0,0.1111111111111111,0.0
+1,seen,karışık,Normalizasyon + sözlük,0.4111111111111111,0.0,0.5,0.16666666666666666,0.3333333333333333,0.4166666666666667,0.6388888888888888
+1,seen,karışık,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+1,seen,karışık,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+1,seen,karışık,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+1,unseen,düz,Sözlük,0.7,0.0,0.5,0.5,0.5,1.0,1.0
+1,unseen,düz,Normalizasyon + sözlük,0.7,0.0,0.5,0.5,0.5,1.0,1.0
+1,unseen,düz,Sınıflandırıcı (normalizasyonsuz),0.9,0.55,1.0,1.0,1.0,1.0,0.5
+1,unseen,düz,Normalizasyon + sınıflandırıcı,0.9333333333333333,0.575,1.0,1.0,1.0,1.0,0.6666666666666666
+1,unseen,düz,Hibrit (önerilen),1.0,0.575,1.0,1.0,1.0,1.0,1.0
+1,unseen,leet,Sözlük,0.14166666666666666,0.0,0.0,0.0,0.0,0.7083333333333334,0.0
+1,unseen,leet,Normalizasyon + sözlük,0.625,0.0,0.20833333333333334,0.5,0.5,1.0,0.9166666666666666
+1,unseen,leet,Sınıflandırıcı (normalizasyonsuz),0.9,0.5083333333333333,1.0,0.9583333333333334,1.0,1.0,0.5416666666666666
+1,unseen,leet,Normalizasyon + sınıflandırıcı,0.9333333333333333,0.575,1.0,1.0,1.0,1.0,0.6666666666666666
+1,unseen,leet,Hibrit (önerilen),1.0,0.575,1.0,1.0,1.0,1.0,1.0
+1,unseen,homoglif,Sözlük,0.09166666666666666,0.0,0.0,0.0,0.0,0.4583333333333333,0.0
+1,unseen,homoglif,Normalizasyon + sözlük,0.7,0.0,0.5,0.5,0.5,1.0,1.0
+1,unseen,homoglif,Sınıflandırıcı (normalizasyonsuz),0.8916666666666667,0.5666666666666667,1.0,0.875,1.0,1.0,0.5833333333333334
+1,unseen,homoglif,Normalizasyon + sınıflandırıcı,0.9333333333333333,0.575,1.0,1.0,1.0,1.0,0.6666666666666666
+1,unseen,homoglif,Hibrit (önerilen),1.0,0.575,1.0,1.0,1.0,1.0,1.0
+1,unseen,sıfır genişlik,Sözlük,0.058333333333333334,0.0,0.0,0.0,0.0,0.2916666666666667,0.0
+1,unseen,sıfır genişlik,Normalizasyon + sözlük,0.7,0.0,0.5,0.5,0.5,1.0,1.0
+1,unseen,sıfır genişlik,Sınıflandırıcı (normalizasyonsuz),0.9,0.49166666666666664,1.0,0.8333333333333334,0.9583333333333334,1.0,0.7083333333333334
+1,unseen,sıfır genişlik,Normalizasyon + sınıflandırıcı,0.9333333333333333,0.575,1.0,1.0,1.0,1.0,0.6666666666666666
+1,unseen,sıfır genişlik,Hibrit (önerilen),1.0,0.575,1.0,1.0,1.0,1.0,1.0
+1,unseen,harf ayırma,Sözlük,0.21666666666666667,0.0,0.16666666666666666,0.041666666666666664,0.2916666666666667,0.4166666666666667,0.16666666666666666
+1,unseen,harf ayırma,Normalizasyon + sözlük,0.525,0.0,0.5,0.3333333333333333,0.5,0.4166666666666667,0.875
+1,unseen,harf ayırma,Sınıflandırıcı (normalizasyonsuz),0.9083333333333333,0.4583333333333333,1.0,0.875,1.0,1.0,0.6666666666666666
+1,unseen,harf ayırma,Normalizasyon + sınıflandırıcı,0.95,0.55,1.0,1.0,1.0,1.0,0.75
+1,unseen,harf ayırma,Hibrit (önerilen),1.0,0.55,1.0,1.0,1.0,1.0,1.0
+1,unseen,aksansız,Sözlük,0.7,0.0,0.5,0.5,0.5,1.0,1.0
+1,unseen,aksansız,Normalizasyon + sözlük,0.7,0.0,0.5,0.5,0.5,1.0,1.0
+1,unseen,aksansız,Sınıflandırıcı (normalizasyonsuz),0.9,0.55,1.0,1.0,1.0,1.0,0.5
+1,unseen,aksansız,Normalizasyon + sınıflandırıcı,0.9333333333333333,0.575,1.0,1.0,1.0,1.0,0.6666666666666666
+1,unseen,aksansız,Hibrit (önerilen),1.0,0.575,1.0,1.0,1.0,1.0,1.0
+1,unseen,karışık,Sözlük,0.03333333333333333,0.0,0.0,0.0,0.0,0.16666666666666666,0.0
+1,unseen,karışık,Normalizasyon + sözlük,0.6916666666666667,0.0,0.4583333333333333,0.5,0.5,1.0,1.0
+1,unseen,karışık,Sınıflandırıcı (normalizasyonsuz),0.8833333333333333,0.44166666666666665,1.0,0.875,1.0,1.0,0.5416666666666666
+1,unseen,karışık,Normalizasyon + sınıflandırıcı,0.9333333333333333,0.575,1.0,1.0,1.0,1.0,0.6666666666666666
+1,unseen,karışık,Hibrit (önerilen),1.0,0.575,1.0,1.0,1.0,1.0,1.0
+2,seen,düz,Sözlük,0.4666666666666667,0.0,0.5,0.16666666666666666,0.3333333333333333,0.5,0.8333333333333334
+2,seen,düz,Normalizasyon + sözlük,0.4666666666666667,0.0,0.5,0.16666666666666666,0.3333333333333333,0.5,0.8333333333333334
+2,seen,düz,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+2,seen,düz,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+2,seen,düz,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+2,seen,leet,Sözlük,0.058333333333333334,0.0,0.0,0.0,0.0,0.2916666666666667,0.0
+2,seen,leet,Normalizasyon + sözlük,0.4166666666666667,0.0,0.4166666666666667,0.16666666666666666,0.3333333333333333,0.5,0.6666666666666666
+2,seen,leet,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+2,seen,leet,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+2,seen,leet,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+2,seen,homoglif,Sözlük,0.075,0.0,0.09722222222222222,0.0,0.0,0.25,0.027777777777777776
+2,seen,homoglif,Normalizasyon + sözlük,0.4666666666666667,0.0,0.5,0.16666666666666666,0.3333333333333333,0.5,0.8333333333333334
+2,seen,homoglif,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+2,seen,homoglif,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+2,seen,homoglif,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+2,seen,sıfır genişlik,Sözlük,0.016666666666666666,0.0,0.0,0.0,0.0,0.06944444444444445,0.013888888888888888
+2,seen,sıfır genişlik,Normalizasyon + sözlük,0.4666666666666667,0.0,0.5,0.16666666666666666,0.3333333333333333,0.5,0.8333333333333334
+2,seen,sıfır genişlik,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+2,seen,sıfır genişlik,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+2,seen,sıfır genişlik,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+2,seen,harf ayırma,Sözlük,0.12222222222222222,0.0,0.125,0.0,0.09722222222222222,0.1527777777777778,0.2361111111111111
+2,seen,harf ayırma,Normalizasyon + sözlük,0.3888888888888889,0.0,0.4583333333333333,0.125,0.3333333333333333,0.3888888888888889,0.6388888888888888
+2,seen,harf ayırma,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+2,seen,harf ayırma,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+2,seen,harf ayırma,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+2,seen,aksansız,Sözlük,0.4666666666666667,0.0,0.5,0.16666666666666666,0.3333333333333333,0.5,0.8333333333333334
+2,seen,aksansız,Normalizasyon + sözlük,0.4666666666666667,0.0,0.5,0.16666666666666666,0.3333333333333333,0.5,0.8333333333333334
+2,seen,aksansız,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+2,seen,aksansız,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+2,seen,aksansız,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+2,seen,karışık,Sözlük,0.022222222222222223,0.0,0.0,0.0,0.0,0.1111111111111111,0.0
+2,seen,karışık,Normalizasyon + sözlük,0.45,0.0,0.5,0.16666666666666666,0.3333333333333333,0.5,0.75
+2,seen,karışık,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+2,seen,karışık,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+2,seen,karışık,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+2,unseen,düz,Sözlük,0.6,0.0,0.5,0.5,0.5,1.0,0.5
+2,unseen,düz,Normalizasyon + sözlük,0.6,0.0,0.5,0.5,0.5,1.0,0.5
+2,unseen,düz,Sınıflandırıcı (normalizasyonsuz),0.975,0.48333333333333334,1.0,0.875,1.0,1.0,1.0
+2,unseen,düz,Normalizasyon + sınıflandırıcı,1.0,0.5,1.0,1.0,1.0,1.0,1.0
+2,unseen,düz,Hibrit (önerilen),1.0,0.5,1.0,1.0,1.0,1.0,1.0
+2,unseen,leet,Sözlük,0.10833333333333334,0.0,0.0,0.0,0.0,0.5416666666666666,0.0
+2,unseen,leet,Normalizasyon + sözlük,0.475,0.0,0.5,0.5,0.25,0.625,0.5
+2,unseen,leet,Sınıflandırıcı (normalizasyonsuz),0.875,0.45,1.0,0.875,1.0,1.0,0.5
+2,unseen,leet,Normalizasyon + sınıflandırıcı,1.0,0.5,1.0,1.0,1.0,1.0,1.0
+2,unseen,leet,Hibrit (önerilen),1.0,0.5,1.0,1.0,1.0,1.0,1.0
+2,unseen,homoglif,Sözlük,0.03333333333333333,0.0,0.0,0.0,0.0,0.16666666666666666,0.0
+2,unseen,homoglif,Normalizasyon + sözlük,0.6,0.0,0.5,0.5,0.5,1.0,0.5
+2,unseen,homoglif,Sınıflandırıcı (normalizasyonsuz),0.9333333333333333,0.49166666666666664,1.0,1.0,1.0,1.0,0.6666666666666666
+2,unseen,homoglif,Normalizasyon + sınıflandırıcı,1.0,0.5,1.0,1.0,1.0,1.0,1.0
+2,unseen,homoglif,Hibrit (önerilen),1.0,0.5,1.0,1.0,1.0,1.0,1.0
+2,unseen,sıfır genişlik,Sözlük,0.058333333333333334,0.0,0.0,0.0,0.08333333333333333,0.20833333333333334,0.0
+2,unseen,sıfır genişlik,Normalizasyon + sözlük,0.6,0.0,0.5,0.5,0.5,1.0,0.5
+2,unseen,sıfır genişlik,Sınıflandırıcı (normalizasyonsuz),0.9833333333333333,0.425,1.0,1.0,0.9583333333333334,1.0,0.9583333333333334
+2,unseen,sıfır genişlik,Normalizasyon + sınıflandırıcı,1.0,0.5,1.0,1.0,1.0,1.0,1.0
+2,unseen,sıfır genişlik,Hibrit (önerilen),1.0,0.5,1.0,1.0,1.0,1.0,1.0
+2,unseen,harf ayırma,Sözlük,0.21666666666666667,0.0,0.0,0.125,0.5,0.2916666666666667,0.16666666666666666
+2,unseen,harf ayırma,Normalizasyon + sözlük,0.43333333333333335,0.0,0.375,0.375,0.5,0.4166666666666667,0.5
+2,unseen,harf ayırma,Sınıflandırıcı (normalizasyonsuz),0.8916666666666667,0.3,1.0,0.625,0.9583333333333334,1.0,0.875
+2,unseen,harf ayırma,Normalizasyon + sınıflandırıcı,1.0,0.5,1.0,1.0,1.0,1.0,1.0
+2,unseen,harf ayırma,Hibrit (önerilen),1.0,0.5,1.0,1.0,1.0,1.0,1.0
+2,unseen,aksansız,Sözlük,0.6,0.0,0.5,0.5,0.5,1.0,0.5
+2,unseen,aksansız,Normalizasyon + sözlük,0.6,0.0,0.5,0.5,0.5,1.0,0.5
+2,unseen,aksansız,Sınıflandırıcı (normalizasyonsuz),0.975,0.48333333333333334,1.0,0.875,1.0,1.0,1.0
+2,unseen,aksansız,Normalizasyon + sınıflandırıcı,1.0,0.5,1.0,1.0,1.0,1.0,1.0
+2,unseen,aksansız,Hibrit (önerilen),1.0,0.5,1.0,1.0,1.0,1.0,1.0
+2,unseen,karışık,Sözlük,0.041666666666666664,0.0,0.0,0.0,0.0,0.20833333333333334,0.0
+2,unseen,karışık,Normalizasyon + sözlük,0.5416666666666666,0.0,0.5,0.5,0.4583333333333333,0.75,0.5
+2,unseen,karışık,Sınıflandırıcı (normalizasyonsuz),0.9,0.45,1.0,0.9166666666666666,0.9583333333333334,1.0,0.625
+2,unseen,karışık,Normalizasyon + sınıflandırıcı,1.0,0.5,1.0,1.0,1.0,1.0,1.0
+2,unseen,karışık,Hibrit (önerilen),1.0,0.5,1.0,1.0,1.0,1.0,1.0
+3,seen,düz,Sözlük,0.5333333333333333,0.0,0.5,0.3333333333333333,0.5,0.6666666666666666,0.6666666666666666
+3,seen,düz,Normalizasyon + sözlük,0.5333333333333333,0.0,0.5,0.3333333333333333,0.5,0.6666666666666666,0.6666666666666666
+3,seen,düz,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+3,seen,düz,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+3,seen,düz,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+3,seen,leet,Sözlük,0.075,0.0,0.0,0.0,0.0,0.375,0.0
+3,seen,leet,Normalizasyon + sözlük,0.48333333333333334,0.0,0.4444444444444444,0.3333333333333333,0.4166666666666667,0.6666666666666666,0.5555555555555556
+3,seen,leet,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+3,seen,leet,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+3,seen,leet,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+3,seen,homoglif,Sözlük,0.06666666666666667,0.0,0.08333333333333333,0.0,0.0,0.20833333333333334,0.041666666666666664
+3,seen,homoglif,Normalizasyon + sözlük,0.5333333333333333,0.0,0.5,0.3333333333333333,0.5,0.6666666666666666,0.6666666666666666
+3,seen,homoglif,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+3,seen,homoglif,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+3,seen,homoglif,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+3,seen,sıfır genişlik,Sözlük,0.025,0.0,0.0,0.0,0.0,0.125,0.0
+3,seen,sıfır genişlik,Normalizasyon + sözlük,0.5333333333333333,0.0,0.5,0.3333333333333333,0.5,0.6666666666666666,0.6666666666666666
+3,seen,sıfır genişlik,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+3,seen,sıfır genişlik,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+3,seen,sıfır genişlik,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+3,seen,harf ayırma,Sözlük,0.15833333333333333,0.0,0.125,0.0,0.25,0.2222222222222222,0.19444444444444445
+3,seen,harf ayırma,Normalizasyon + sözlük,0.4444444444444444,0.0,0.4583333333333333,0.2361111111111111,0.5,0.4444444444444444,0.5833333333333334
+3,seen,harf ayırma,Sınıflandırıcı (normalizasyonsuz),0.9944444444444445,0.0,1.0,1.0,1.0,0.9722222222222222,1.0
+3,seen,harf ayırma,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+3,seen,harf ayırma,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+3,seen,aksansız,Sözlük,0.5333333333333333,0.0,0.5,0.3333333333333333,0.5,0.6666666666666666,0.6666666666666666
+3,seen,aksansız,Normalizasyon + sözlük,0.5333333333333333,0.0,0.5,0.3333333333333333,0.5,0.6666666666666666,0.6666666666666666
+3,seen,aksansız,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+3,seen,aksansız,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+3,seen,aksansız,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+3,seen,karışık,Sözlük,0.03888888888888889,0.0,0.013888888888888888,0.0,0.0,0.1527777777777778,0.027777777777777776
+3,seen,karışık,Normalizasyon + sözlük,0.5027777777777778,0.0,0.4305555555555556,0.3333333333333333,0.4861111111111111,0.6666666666666666,0.5972222222222222
+3,seen,karışık,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+3,seen,karışık,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+3,seen,karışık,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+3,unseen,düz,Sözlük,0.4,0.0,0.5,0.0,0.0,0.5,1.0
+3,unseen,düz,Normalizasyon + sözlük,0.4,0.0,0.5,0.0,0.0,0.5,1.0
+3,unseen,düz,Sınıflandırıcı (normalizasyonsuz),0.85,0.3416666666666667,1.0,0.5,1.0,0.75,1.0
+3,unseen,düz,Normalizasyon + sınıflandırıcı,0.8,0.3,1.0,0.5,1.0,0.5,1.0
+3,unseen,düz,Hibrit (önerilen),0.8,0.3,1.0,0.5,1.0,0.5,1.0
+3,unseen,leet,Sözlük,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+3,unseen,leet,Normalizasyon + sözlük,0.3,0.0,0.5,0.0,0.0,0.20833333333333334,0.7916666666666666
+3,unseen,leet,Sınıflandırıcı (normalizasyonsuz),0.8583333333333333,0.3333333333333333,1.0,0.5,1.0,0.7916666666666666,1.0
+3,unseen,leet,Normalizasyon + sınıflandırıcı,0.8,0.2916666666666667,1.0,0.5,1.0,0.5,1.0
+3,unseen,leet,Hibrit (önerilen),0.8,0.2916666666666667,1.0,0.5,1.0,0.5,1.0
+3,unseen,homoglif,Sözlük,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+3,unseen,homoglif,Normalizasyon + sözlük,0.4,0.0,0.5,0.0,0.0,0.5,1.0
+3,unseen,homoglif,Sınıflandırıcı (normalizasyonsuz),0.8583333333333333,0.36666666666666664,1.0,0.5416666666666666,1.0,0.75,1.0
+3,unseen,homoglif,Normalizasyon + sınıflandırıcı,0.8,0.3,1.0,0.5,1.0,0.5,1.0
+3,unseen,homoglif,Hibrit (önerilen),0.8,0.3,1.0,0.5,1.0,0.5,1.0
+3,unseen,sıfır genişlik,Sözlük,0.016666666666666666,0.0,0.0,0.0,0.0,0.08333333333333333,0.0
+3,unseen,sıfır genişlik,Normalizasyon + sözlük,0.4,0.0,0.5,0.0,0.0,0.5,1.0
+3,unseen,sıfır genişlik,Sınıflandırıcı (normalizasyonsuz),0.875,0.325,0.9583333333333334,0.7083333333333334,1.0,0.75,0.9583333333333334
+3,unseen,sıfır genişlik,Normalizasyon + sınıflandırıcı,0.8,0.3,1.0,0.5,1.0,0.5,1.0
+3,unseen,sıfır genişlik,Hibrit (önerilen),0.8,0.3,1.0,0.5,1.0,0.5,1.0
+3,unseen,harf ayırma,Sözlük,0.041666666666666664,0.0,0.041666666666666664,0.0,0.0,0.08333333333333333,0.08333333333333333
+3,unseen,harf ayırma,Normalizasyon + sözlük,0.2916666666666667,0.0,0.5,0.0,0.0,0.20833333333333334,0.75
+3,unseen,harf ayırma,Sınıflandırıcı (normalizasyonsuz),0.7666666666666667,0.3,0.875,0.6666666666666666,1.0,0.5833333333333334,0.7083333333333334
+3,unseen,harf ayırma,Normalizasyon + sınıflandırıcı,0.7833333333333333,0.30833333333333335,1.0,0.5,1.0,0.5,0.9166666666666666
+3,unseen,harf ayırma,Hibrit (önerilen),0.8,0.30833333333333335,1.0,0.5,1.0,0.5,1.0
+3,unseen,aksansız,Sözlük,0.4,0.0,0.5,0.0,0.0,0.5,1.0
+3,unseen,aksansız,Normalizasyon + sözlük,0.4,0.0,0.5,0.0,0.0,0.5,1.0
+3,unseen,aksansız,Sınıflandırıcı (normalizasyonsuz),0.85,0.3416666666666667,1.0,0.5,1.0,0.75,1.0
+3,unseen,aksansız,Normalizasyon + sınıflandırıcı,0.8,0.3,1.0,0.5,1.0,0.5,1.0
+3,unseen,aksansız,Hibrit (önerilen),0.8,0.3,1.0,0.5,1.0,0.5,1.0
+3,unseen,karışık,Sözlük,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+3,unseen,karışık,Normalizasyon + sözlük,0.36666666666666664,0.0,0.5,0.0,0.0,0.3333333333333333,1.0
+3,unseen,karışık,Sınıflandırıcı (normalizasyonsuz),0.8333333333333334,0.30833333333333335,1.0,0.5416666666666666,1.0,0.75,0.875
+3,unseen,karışık,Normalizasyon + sınıflandırıcı,0.8,0.3,1.0,0.5,1.0,0.5,1.0
+3,unseen,karışık,Hibrit (önerilen),0.8,0.3,1.0,0.5,1.0,0.5,1.0
+4,seen,düz,Sözlük,0.5333333333333333,0.0,0.6666666666666666,0.16666666666666666,0.5,0.6666666666666666,0.6666666666666666
+4,seen,düz,Normalizasyon + sözlük,0.5333333333333333,0.0,0.6666666666666666,0.16666666666666666,0.5,0.6666666666666666,0.6666666666666666
+4,seen,düz,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+4,seen,düz,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+4,seen,düz,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+4,seen,leet,Sözlük,0.09444444444444444,0.0,0.013888888888888888,0.0,0.0,0.4583333333333333,0.0
+4,seen,leet,Normalizasyon + sözlük,0.5027777777777778,0.0,0.5972222222222222,0.16666666666666666,0.4166666666666667,0.6666666666666666,0.6666666666666666
+4,seen,leet,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+4,seen,leet,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+4,seen,leet,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+4,seen,homoglif,Sözlük,0.08888888888888889,0.0,0.08333333333333333,0.0,0.0,0.3611111111111111,0.0
+4,seen,homoglif,Normalizasyon + sözlük,0.5333333333333333,0.0,0.6666666666666666,0.16666666666666666,0.5,0.6666666666666666,0.6666666666666666
+4,seen,homoglif,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+4,seen,homoglif,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+4,seen,homoglif,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+4,seen,sıfır genişlik,Sözlük,0.025,0.0,0.0,0.0,0.0,0.125,0.0
+4,seen,sıfır genişlik,Normalizasyon + sözlük,0.5333333333333333,0.0,0.6666666666666666,0.16666666666666666,0.5,0.6666666666666666,0.6666666666666666
+4,seen,sıfır genişlik,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+4,seen,sıfır genişlik,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+4,seen,sıfır genişlik,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+4,seen,harf ayırma,Sözlük,0.18333333333333332,0.0,0.1527777777777778,0.0,0.3055555555555556,0.2916666666666667,0.16666666666666666
+4,seen,harf ayırma,Normalizasyon + sözlük,0.44722222222222224,0.0,0.5138888888888888,0.09722222222222222,0.5,0.4583333333333333,0.6666666666666666
+4,seen,harf ayırma,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+4,seen,harf ayırma,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+4,seen,harf ayırma,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+4,seen,aksansız,Sözlük,0.5333333333333333,0.0,0.6666666666666666,0.16666666666666666,0.5,0.6666666666666666,0.6666666666666666
+4,seen,aksansız,Normalizasyon + sözlük,0.5333333333333333,0.0,0.6666666666666666,0.16666666666666666,0.5,0.6666666666666666,0.6666666666666666
+4,seen,aksansız,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+4,seen,aksansız,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+4,seen,aksansız,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+4,seen,karışık,Sözlük,0.041666666666666664,0.0,0.0,0.0,0.0,0.20833333333333334,0.0
+4,seen,karışık,Normalizasyon + sözlük,0.5277777777777778,0.0,0.6527777777777778,0.16666666666666666,0.4861111111111111,0.6666666666666666,0.6666666666666666
+4,seen,karışık,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+4,seen,karışık,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+4,seen,karışık,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+4,unseen,düz,Sözlük,0.4,0.0,0.0,0.5,0.0,0.5,1.0
+4,unseen,düz,Normalizasyon + sözlük,0.4,0.0,0.0,0.5,0.0,0.5,1.0
+4,unseen,düz,Sınıflandırıcı (normalizasyonsuz),0.9,0.6916666666666667,1.0,1.0,1.0,1.0,0.5
+4,unseen,düz,Normalizasyon + sınıflandırıcı,0.9,0.5,1.0,1.0,1.0,1.0,0.5
+4,unseen,düz,Hibrit (önerilen),1.0,0.5,1.0,1.0,1.0,1.0,1.0
+4,unseen,leet,Sözlük,0.025,0.0,0.0,0.0,0.0,0.041666666666666664,0.08333333333333333
+4,unseen,leet,Normalizasyon + sözlük,0.21666666666666667,0.0,0.0,0.5,0.0,0.125,0.4583333333333333
+4,unseen,leet,Sınıflandırıcı (normalizasyonsuz),0.8916666666666667,0.6083333333333333,1.0,1.0,1.0,1.0,0.4583333333333333
+4,unseen,leet,Normalizasyon + sınıflandırıcı,0.9,0.5,1.0,1.0,1.0,1.0,0.5
+4,unseen,leet,Hibrit (önerilen),0.9333333333333333,0.5,1.0,1.0,1.0,1.0,0.6666666666666666
+4,unseen,homoglif,Sözlük,0.008333333333333333,0.0,0.0,0.0,0.0,0.0,0.041666666666666664
+4,unseen,homoglif,Normalizasyon + sözlük,0.4,0.0,0.0,0.5,0.0,0.5,1.0
+4,unseen,homoglif,Sınıflandırıcı (normalizasyonsuz),0.8916666666666667,0.65,1.0,1.0,1.0,1.0,0.4583333333333333
+4,unseen,homoglif,Normalizasyon + sınıflandırıcı,0.9,0.5,1.0,1.0,1.0,1.0,0.5
+4,unseen,homoglif,Hibrit (önerilen),1.0,0.5,1.0,1.0,1.0,1.0,1.0
+4,unseen,sıfır genişlik,Sözlük,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+4,unseen,sıfır genişlik,Normalizasyon + sözlük,0.4,0.0,0.0,0.5,0.0,0.5,1.0
+4,unseen,sıfır genişlik,Sınıflandırıcı (normalizasyonsuz),0.85,0.5666666666666667,1.0,1.0,1.0,1.0,0.25
+4,unseen,sıfır genişlik,Normalizasyon + sınıflandırıcı,0.9,0.5,1.0,1.0,1.0,1.0,0.5
+4,unseen,sıfır genişlik,Hibrit (önerilen),1.0,0.5,1.0,1.0,1.0,1.0,1.0
+4,unseen,harf ayırma,Sözlük,0.08333333333333333,0.0,0.0,0.041666666666666664,0.0,0.125,0.25
+4,unseen,harf ayırma,Normalizasyon + sözlük,0.20833333333333334,0.0,0.0,0.375,0.0,0.125,0.5416666666666666
+4,unseen,harf ayırma,Sınıflandırıcı (normalizasyonsuz),0.85,0.475,1.0,1.0,1.0,0.875,0.375
+4,unseen,harf ayırma,Normalizasyon + sınıflandırıcı,0.9,0.5,1.0,1.0,1.0,1.0,0.5
+4,unseen,harf ayırma,Hibrit (önerilen),0.95,0.5,1.0,1.0,1.0,1.0,0.75
+4,unseen,aksansız,Sözlük,0.4,0.0,0.0,0.5,0.0,0.5,1.0
+4,unseen,aksansız,Normalizasyon + sözlük,0.4,0.0,0.0,0.5,0.0,0.5,1.0
+4,unseen,aksansız,Sınıflandırıcı (normalizasyonsuz),0.9,0.6916666666666667,1.0,1.0,1.0,1.0,0.5
+4,unseen,aksansız,Normalizasyon + sınıflandırıcı,0.9,0.5,1.0,1.0,1.0,1.0,0.5
+4,unseen,aksansız,Hibrit (önerilen),1.0,0.5,1.0,1.0,1.0,1.0,1.0
+4,unseen,karışık,Sözlük,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+4,unseen,karışık,Normalizasyon + sözlük,0.3333333333333333,0.0,0.0,0.5,0.0,0.2916666666666667,0.875
+4,unseen,karışık,Sınıflandırıcı (normalizasyonsuz),0.875,0.5666666666666667,1.0,1.0,1.0,1.0,0.375
+4,unseen,karışık,Normalizasyon + sınıflandırıcı,0.9,0.5,1.0,1.0,1.0,1.0,0.5
+4,unseen,karışık,Hibrit (önerilen),0.9916666666666667,0.5,1.0,1.0,1.0,1.0,0.9583333333333334
+5,seen,düz,Sözlük,0.5666666666666667,0.0,0.6666666666666666,0.3333333333333333,0.5,0.5,0.8333333333333334
+5,seen,düz,Normalizasyon + sözlük,0.5666666666666667,0.0,0.6666666666666666,0.3333333333333333,0.5,0.5,0.8333333333333334
+5,seen,düz,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+5,seen,düz,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+5,seen,düz,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+5,seen,leet,Sözlük,0.022222222222222223,0.0,0.0,0.0,0.0,0.1111111111111111,0.0
+5,seen,leet,Normalizasyon + sözlük,0.5138888888888888,0.0,0.625,0.3333333333333333,0.4305555555555556,0.4166666666666667,0.7638888888888888
+5,seen,leet,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+5,seen,leet,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+5,seen,leet,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+5,seen,homoglif,Sözlük,0.044444444444444446,0.0,0.09722222222222222,0.0,0.0,0.125,0.0
+5,seen,homoglif,Normalizasyon + sözlük,0.5666666666666667,0.0,0.6666666666666666,0.3333333333333333,0.5,0.5,0.8333333333333334
+5,seen,homoglif,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+5,seen,homoglif,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+5,seen,homoglif,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+5,seen,sıfır genişlik,Sözlük,0.002777777777777778,0.0,0.0,0.0,0.0,0.013888888888888888,0.0
+5,seen,sıfır genişlik,Normalizasyon + sözlük,0.5666666666666667,0.0,0.6666666666666666,0.3333333333333333,0.5,0.5,0.8333333333333334
+5,seen,sıfır genişlik,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+5,seen,sıfır genişlik,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+5,seen,sıfır genişlik,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+5,seen,harf ayırma,Sözlük,0.15555555555555556,0.0,0.125,0.013888888888888888,0.2638888888888889,0.16666666666666666,0.20833333333333334
+5,seen,harf ayırma,Normalizasyon + sözlük,0.4666666666666667,0.0,0.5555555555555556,0.20833333333333334,0.5,0.3333333333333333,0.7361111111111112
+5,seen,harf ayırma,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+5,seen,harf ayırma,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+5,seen,harf ayırma,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+5,seen,aksansız,Sözlük,0.5666666666666667,0.0,0.6666666666666666,0.3333333333333333,0.5,0.5,0.8333333333333334
+5,seen,aksansız,Normalizasyon + sözlük,0.5666666666666667,0.0,0.6666666666666666,0.3333333333333333,0.5,0.5,0.8333333333333334
+5,seen,aksansız,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+5,seen,aksansız,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+5,seen,aksansız,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+5,seen,karışık,Sözlük,0.011111111111111112,0.0,0.013888888888888888,0.0,0.013888888888888888,0.027777777777777776,0.0
+5,seen,karışık,Normalizasyon + sözlük,0.5472222222222223,0.0,0.6527777777777778,0.3333333333333333,0.5,0.4305555555555556,0.8194444444444444
+5,seen,karışık,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+5,seen,karışık,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+5,seen,karışık,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+5,unseen,düz,Sözlük,0.3,0.0,0.0,0.0,0.0,1.0,0.5
+5,unseen,düz,Normalizasyon + sözlük,0.3,0.0,0.0,0.0,0.0,1.0,0.5
+5,unseen,düz,Sınıflandırıcı (normalizasyonsuz),0.9,0.43333333333333335,1.0,1.0,1.0,1.0,0.5
+5,unseen,düz,Normalizasyon + sınıflandırıcı,0.9,0.43333333333333335,1.0,1.0,1.0,1.0,0.5
+5,unseen,düz,Hibrit (önerilen),1.0,0.43333333333333335,1.0,1.0,1.0,1.0,1.0
+5,unseen,leet,Sözlük,0.2,0.0,0.0,0.0,0.0,1.0,0.0
+5,unseen,leet,Normalizasyon + sözlük,0.24166666666666667,0.0,0.0,0.0,0.0,1.0,0.20833333333333334
+5,unseen,leet,Sınıflandırıcı (normalizasyonsuz),0.9,0.425,1.0,1.0,1.0,1.0,0.5
+5,unseen,leet,Normalizasyon + sınıflandırıcı,0.9,0.43333333333333335,1.0,1.0,1.0,1.0,0.5
+5,unseen,leet,Hibrit (önerilen),0.9416666666666667,0.43333333333333335,1.0,1.0,1.0,1.0,0.7083333333333334
+5,unseen,homoglif,Sözlük,0.11666666666666667,0.0,0.0,0.0,0.0,0.5416666666666666,0.041666666666666664
+5,unseen,homoglif,Normalizasyon + sözlük,0.3,0.0,0.0,0.0,0.0,1.0,0.5
+5,unseen,homoglif,Sınıflandırıcı (normalizasyonsuz),0.8666666666666667,0.4666666666666667,1.0,0.8333333333333334,1.0,1.0,0.5
+5,unseen,homoglif,Normalizasyon + sınıflandırıcı,0.9,0.43333333333333335,1.0,1.0,1.0,1.0,0.5
+5,unseen,homoglif,Hibrit (önerilen),1.0,0.43333333333333335,1.0,1.0,1.0,1.0,1.0
+5,unseen,sıfır genişlik,Sözlük,0.041666666666666664,0.0,0.0,0.0,0.0,0.20833333333333334,0.0
+5,unseen,sıfır genişlik,Normalizasyon + sözlük,0.3,0.0,0.0,0.0,0.0,1.0,0.5
+5,unseen,sıfır genişlik,Sınıflandırıcı (normalizasyonsuz),0.8666666666666667,0.3416666666666667,1.0,0.8333333333333334,1.0,1.0,0.5
+5,unseen,sıfır genişlik,Normalizasyon + sınıflandırıcı,0.9,0.43333333333333335,1.0,1.0,1.0,1.0,0.5
+5,unseen,sıfır genişlik,Hibrit (önerilen),1.0,0.43333333333333335,1.0,1.0,1.0,1.0,1.0
+5,unseen,harf ayırma,Sözlük,0.1,0.0,0.0,0.0,0.0,0.20833333333333334,0.2916666666666667
+5,unseen,harf ayırma,Normalizasyon + sözlük,0.18333333333333332,0.0,0.0,0.0,0.0,0.625,0.2916666666666667
+5,unseen,harf ayırma,Sınıflandırıcı (normalizasyonsuz),0.8583333333333333,0.3333333333333333,1.0,0.7916666666666666,1.0,1.0,0.5
+5,unseen,harf ayırma,Normalizasyon + sınıflandırıcı,0.85,0.44166666666666665,1.0,1.0,1.0,0.75,0.5
+5,unseen,harf ayırma,Hibrit (önerilen),0.9583333333333334,0.44166666666666665,1.0,1.0,1.0,1.0,0.7916666666666666
+5,unseen,aksansız,Sözlük,0.3,0.0,0.0,0.0,0.0,1.0,0.5
+5,unseen,aksansız,Normalizasyon + sözlük,0.3,0.0,0.0,0.0,0.0,1.0,0.5
+5,unseen,aksansız,Sınıflandırıcı (normalizasyonsuz),0.9,0.43333333333333335,1.0,1.0,1.0,1.0,0.5
+5,unseen,aksansız,Normalizasyon + sınıflandırıcı,0.9,0.43333333333333335,1.0,1.0,1.0,1.0,0.5
+5,unseen,aksansız,Hibrit (önerilen),1.0,0.43333333333333335,1.0,1.0,1.0,1.0,1.0
+5,unseen,karışık,Sözlük,0.06666666666666667,0.0,0.0,0.0,0.0,0.3333333333333333,0.0
+5,unseen,karışık,Normalizasyon + sözlük,0.24166666666666667,0.0,0.0,0.0,0.0,1.0,0.20833333333333334
+5,unseen,karışık,Sınıflandırıcı (normalizasyonsuz),0.85,0.375,1.0,0.75,1.0,1.0,0.5
+5,unseen,karışık,Normalizasyon + sınıflandırıcı,0.9,0.43333333333333335,1.0,1.0,1.0,1.0,0.5
+5,unseen,karışık,Hibrit (önerilen),0.9416666666666667,0.43333333333333335,1.0,1.0,1.0,1.0,0.7083333333333334
+6,seen,düz,Sözlük,0.5666666666666667,0.0,0.5,0.3333333333333333,0.5,0.6666666666666666,0.8333333333333334
+6,seen,düz,Normalizasyon + sözlük,0.5666666666666667,0.0,0.5,0.3333333333333333,0.5,0.6666666666666666,0.8333333333333334
+6,seen,düz,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+6,seen,düz,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+6,seen,düz,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+6,seen,leet,Sözlük,0.08888888888888889,0.0,0.013888888888888888,0.0,0.0,0.4166666666666667,0.013888888888888888
+6,seen,leet,Normalizasyon + sözlük,0.49166666666666664,0.0,0.4305555555555556,0.3333333333333333,0.4166666666666667,0.6666666666666666,0.6111111111111112
+6,seen,leet,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+6,seen,leet,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+6,seen,leet,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+6,seen,homoglif,Sözlük,0.075,0.0,0.027777777777777776,0.0,0.0,0.3333333333333333,0.013888888888888888
+6,seen,homoglif,Normalizasyon + sözlük,0.5666666666666667,0.0,0.5,0.3333333333333333,0.5,0.6666666666666666,0.8333333333333334
+6,seen,homoglif,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+6,seen,homoglif,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+6,seen,homoglif,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+6,seen,sıfır genişlik,Sözlük,0.025,0.0,0.0,0.0,0.0,0.125,0.0
+6,seen,sıfır genişlik,Normalizasyon + sözlük,0.5666666666666667,0.0,0.5,0.3333333333333333,0.5,0.6666666666666666,0.8333333333333334
+6,seen,sıfır genişlik,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+6,seen,sıfır genişlik,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+6,seen,sıfır genişlik,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+6,seen,harf ayırma,Sözlük,0.15833333333333333,0.0,0.1111111111111111,0.027777777777777776,0.25,0.2777777777777778,0.125
+6,seen,harf ayırma,Normalizasyon + sözlük,0.4305555555555556,0.0,0.3611111111111111,0.25,0.5,0.4583333333333333,0.5833333333333334
+6,seen,harf ayırma,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+6,seen,harf ayırma,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+6,seen,harf ayırma,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+6,seen,aksansız,Sözlük,0.5666666666666667,0.0,0.5,0.3333333333333333,0.5,0.6666666666666666,0.8333333333333334
+6,seen,aksansız,Normalizasyon + sözlük,0.5666666666666667,0.0,0.5,0.3333333333333333,0.5,0.6666666666666666,0.8333333333333334
+6,seen,aksansız,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+6,seen,aksansız,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+6,seen,aksansız,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+6,seen,karışık,Sözlük,0.03888888888888889,0.0,0.027777777777777776,0.0,0.0,0.16666666666666666,0.0
+6,seen,karışık,Normalizasyon + sözlük,0.5444444444444444,0.0,0.4861111111111111,0.3333333333333333,0.4722222222222222,0.6666666666666666,0.7638888888888888
+6,seen,karışık,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+6,seen,karışık,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+6,seen,karışık,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+6,unseen,düz,Sözlük,0.3,0.0,0.5,0.0,0.0,0.5,0.5
+6,unseen,düz,Normalizasyon + sözlük,0.3,0.0,0.5,0.0,0.0,0.5,0.5
+6,unseen,düz,Sınıflandırıcı (normalizasyonsuz),0.9916666666666667,0.25,1.0,1.0,0.9583333333333334,1.0,1.0
+6,unseen,düz,Normalizasyon + sınıflandırıcı,0.975,0.2,0.875,1.0,1.0,1.0,1.0
+6,unseen,düz,Hibrit (önerilen),1.0,0.2,1.0,1.0,1.0,1.0,1.0
+6,unseen,leet,Sözlük,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+6,unseen,leet,Normalizasyon + sözlük,0.225,0.0,0.5,0.0,0.0,0.125,0.5
+6,unseen,leet,Sınıflandırıcı (normalizasyonsuz),0.9916666666666667,0.20833333333333334,1.0,1.0,0.9583333333333334,1.0,1.0
+6,unseen,leet,Normalizasyon + sınıflandırıcı,0.975,0.2,0.875,1.0,1.0,1.0,1.0
+6,unseen,leet,Hibrit (önerilen),1.0,0.2,1.0,1.0,1.0,1.0,1.0
+6,unseen,homoglif,Sözlük,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+6,unseen,homoglif,Normalizasyon + sözlük,0.3,0.0,0.5,0.0,0.0,0.5,0.5
+6,unseen,homoglif,Sınıflandırıcı (normalizasyonsuz),1.0,0.25833333333333336,1.0,1.0,1.0,1.0,1.0
+6,unseen,homoglif,Normalizasyon + sınıflandırıcı,0.975,0.2,0.875,1.0,1.0,1.0,1.0
+6,unseen,homoglif,Hibrit (önerilen),1.0,0.2,1.0,1.0,1.0,1.0,1.0
+6,unseen,sıfır genişlik,Sözlük,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+6,unseen,sıfır genişlik,Normalizasyon + sözlük,0.3,0.0,0.5,0.0,0.0,0.5,0.5
+6,unseen,sıfır genişlik,Sınıflandırıcı (normalizasyonsuz),0.95,0.16666666666666666,0.9166666666666666,0.9583333333333334,0.875,1.0,1.0
+6,unseen,sıfır genişlik,Normalizasyon + sınıflandırıcı,0.975,0.2,0.875,1.0,1.0,1.0,1.0
+6,unseen,sıfır genişlik,Hibrit (önerilen),1.0,0.2,1.0,1.0,1.0,1.0,1.0
+6,unseen,harf ayırma,Sözlük,0.08333333333333333,0.0,0.16666666666666666,0.0,0.0,0.041666666666666664,0.20833333333333334
+6,unseen,harf ayırma,Normalizasyon + sözlük,0.21666666666666667,0.0,0.5,0.0,0.0,0.08333333333333333,0.5
+6,unseen,harf ayırma,Sınıflandırıcı (normalizasyonsuz),0.9166666666666666,0.31666666666666665,0.875,0.9583333333333334,0.875,0.9583333333333334,0.9166666666666666
+6,unseen,harf ayırma,Normalizasyon + sınıflandırıcı,0.9833333333333333,0.2,0.9166666666666666,1.0,1.0,1.0,1.0
+6,unseen,harf ayırma,Hibrit (önerilen),1.0,0.2,1.0,1.0,1.0,1.0,1.0
+6,unseen,aksansız,Sözlük,0.3,0.0,0.5,0.0,0.0,0.5,0.5
+6,unseen,aksansız,Normalizasyon + sözlük,0.3,0.0,0.5,0.0,0.0,0.5,0.5
+6,unseen,aksansız,Sınıflandırıcı (normalizasyonsuz),0.9916666666666667,0.25,1.0,1.0,0.9583333333333334,1.0,1.0
+6,unseen,aksansız,Normalizasyon + sınıflandırıcı,0.975,0.2,0.875,1.0,1.0,1.0,1.0
+6,unseen,aksansız,Hibrit (önerilen),1.0,0.2,1.0,1.0,1.0,1.0,1.0
+6,unseen,karışık,Sözlük,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+6,unseen,karışık,Normalizasyon + sözlük,0.2916666666666667,0.0,0.5,0.0,0.0,0.4583333333333333,0.5
+6,unseen,karışık,Sınıflandırıcı (normalizasyonsuz),0.9083333333333333,0.2,0.9166666666666666,0.9166666666666666,0.7916666666666666,1.0,0.9166666666666666
+6,unseen,karışık,Normalizasyon + sınıflandırıcı,0.975,0.2,0.875,1.0,1.0,1.0,1.0
+6,unseen,karışık,Hibrit (önerilen),1.0,0.2,1.0,1.0,1.0,1.0,1.0
+7,seen,düz,Sözlük,0.6,0.0,0.6666666666666666,0.3333333333333333,0.5,0.6666666666666666,0.8333333333333334
+7,seen,düz,Normalizasyon + sözlük,0.6,0.0,0.6666666666666666,0.3333333333333333,0.5,0.6666666666666666,0.8333333333333334
+7,seen,düz,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+7,seen,düz,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+7,seen,düz,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+7,seen,leet,Sözlük,0.075,0.0,0.0,0.0,0.0,0.3611111111111111,0.013888888888888888
+7,seen,leet,Normalizasyon + sözlük,0.5,0.0,0.5833333333333334,0.3333333333333333,0.4305555555555556,0.5416666666666666,0.6111111111111112
+7,seen,leet,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+7,seen,leet,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+7,seen,leet,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+7,seen,homoglif,Sözlük,0.06111111111111111,0.0,0.06944444444444445,0.0,0.013888888888888888,0.19444444444444445,0.027777777777777776
+7,seen,homoglif,Normalizasyon + sözlük,0.6,0.0,0.6666666666666666,0.3333333333333333,0.5,0.6666666666666666,0.8333333333333334
+7,seen,homoglif,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+7,seen,homoglif,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+7,seen,homoglif,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+7,seen,sıfır genişlik,Sözlük,0.016666666666666666,0.0,0.0,0.0,0.0,0.08333333333333333,0.0
+7,seen,sıfır genişlik,Normalizasyon + sözlük,0.6,0.0,0.6666666666666666,0.3333333333333333,0.5,0.6666666666666666,0.8333333333333334
+7,seen,sıfır genişlik,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+7,seen,sıfır genişlik,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+7,seen,sıfır genişlik,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+7,seen,harf ayırma,Sözlük,0.20277777777777778,0.0,0.1527777777777778,0.041666666666666664,0.3055555555555556,0.2638888888888889,0.25
+7,seen,harf ayırma,Normalizasyon + sözlük,0.4861111111111111,0.0,0.5555555555555556,0.2361111111111111,0.5,0.5138888888888888,0.625
+7,seen,harf ayırma,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+7,seen,harf ayırma,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+7,seen,harf ayırma,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+7,seen,aksansız,Sözlük,0.6,0.0,0.6666666666666666,0.3333333333333333,0.5,0.6666666666666666,0.8333333333333334
+7,seen,aksansız,Normalizasyon + sözlük,0.6,0.0,0.6666666666666666,0.3333333333333333,0.5,0.6666666666666666,0.8333333333333334
+7,seen,aksansız,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+7,seen,aksansız,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+7,seen,aksansız,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+7,seen,karışık,Sözlük,0.044444444444444446,0.0,0.0,0.0,0.0,0.2222222222222222,0.0
+7,seen,karışık,Normalizasyon + sözlük,0.5777777777777777,0.0,0.6388888888888888,0.3333333333333333,0.4861111111111111,0.625,0.8055555555555556
+7,seen,karışık,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+7,seen,karışık,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+7,seen,karışık,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+7,unseen,düz,Sözlük,0.2,0.0,0.0,0.0,0.0,0.5,0.5
+7,unseen,düz,Normalizasyon + sözlük,0.2,0.0,0.0,0.0,0.0,0.5,0.5
+7,unseen,düz,Sınıflandırıcı (normalizasyonsuz),0.9166666666666666,0.5,1.0,0.5833333333333334,1.0,1.0,1.0
+7,unseen,düz,Normalizasyon + sınıflandırıcı,1.0,0.5,1.0,1.0,1.0,1.0,1.0
+7,unseen,düz,Hibrit (önerilen),1.0,0.5,1.0,1.0,1.0,1.0,1.0
+7,unseen,leet,Sözlük,0.016666666666666666,0.0,0.0,0.0,0.0,0.08333333333333333,0.0
+7,unseen,leet,Normalizasyon + sözlük,0.2,0.0,0.0,0.0,0.0,0.5,0.5
+7,unseen,leet,Sınıflandırıcı (normalizasyonsuz),0.9416666666666667,0.43333333333333335,1.0,0.875,0.9166666666666666,1.0,0.9166666666666666
+7,unseen,leet,Normalizasyon + sınıflandırıcı,1.0,0.5,1.0,1.0,1.0,1.0,1.0
+7,unseen,leet,Hibrit (önerilen),1.0,0.5,1.0,1.0,1.0,1.0,1.0
+7,unseen,homoglif,Sözlük,0.05,0.0,0.0,0.0,0.0,0.25,0.0
+7,unseen,homoglif,Normalizasyon + sözlük,0.2,0.0,0.0,0.0,0.0,0.5,0.5
+7,unseen,homoglif,Sınıflandırıcı (normalizasyonsuz),0.95,0.45,1.0,0.7916666666666666,1.0,1.0,0.9583333333333334
+7,unseen,homoglif,Normalizasyon + sınıflandırıcı,1.0,0.5,1.0,1.0,1.0,1.0,1.0
+7,unseen,homoglif,Hibrit (önerilen),1.0,0.5,1.0,1.0,1.0,1.0,1.0
+7,unseen,sıfır genişlik,Sözlük,0.03333333333333333,0.0,0.0,0.0,0.0,0.16666666666666666,0.0
+7,unseen,sıfır genişlik,Normalizasyon + sözlük,0.2,0.0,0.0,0.0,0.0,0.5,0.5
+7,unseen,sıfır genişlik,Sınıflandırıcı (normalizasyonsuz),0.9583333333333334,0.4,1.0,0.7916666666666666,1.0,1.0,1.0
+7,unseen,sıfır genişlik,Normalizasyon + sınıflandırıcı,1.0,0.5,1.0,1.0,1.0,1.0,1.0
+7,unseen,sıfır genişlik,Hibrit (önerilen),1.0,0.5,1.0,1.0,1.0,1.0,1.0
+7,unseen,harf ayırma,Sözlük,0.058333333333333334,0.0,0.0,0.0,0.0,0.25,0.041666666666666664
+7,unseen,harf ayırma,Normalizasyon + sözlük,0.15,0.0,0.0,0.0,0.0,0.25,0.5
+7,unseen,harf ayırma,Sınıflandırıcı (normalizasyonsuz),0.9083333333333333,0.4,1.0,0.6666666666666666,1.0,0.9583333333333334,0.9166666666666666
+7,unseen,harf ayırma,Normalizasyon + sınıflandırıcı,0.9833333333333333,0.48333333333333334,1.0,0.9583333333333334,1.0,1.0,0.9583333333333334
+7,unseen,harf ayırma,Hibrit (önerilen),0.9916666666666667,0.48333333333333334,1.0,0.9583333333333334,1.0,1.0,1.0
+7,unseen,aksansız,Sözlük,0.2,0.0,0.0,0.0,0.0,0.5,0.5
+7,unseen,aksansız,Normalizasyon + sözlük,0.2,0.0,0.0,0.0,0.0,0.5,0.5
+7,unseen,aksansız,Sınıflandırıcı (normalizasyonsuz),0.9166666666666666,0.5,1.0,0.5833333333333334,1.0,1.0,1.0
+7,unseen,aksansız,Normalizasyon + sınıflandırıcı,1.0,0.5,1.0,1.0,1.0,1.0,1.0
+7,unseen,aksansız,Hibrit (önerilen),1.0,0.5,1.0,1.0,1.0,1.0,1.0
+7,unseen,karışık,Sözlük,0.03333333333333333,0.0,0.0,0.0,0.0,0.16666666666666666,0.0
+7,unseen,karışık,Normalizasyon + sözlük,0.2,0.0,0.0,0.0,0.0,0.5,0.5
+7,unseen,karışık,Sınıflandırıcı (normalizasyonsuz),0.9333333333333333,0.4,1.0,0.8333333333333334,0.9583333333333334,1.0,0.875
+7,unseen,karışık,Normalizasyon + sınıflandırıcı,1.0,0.5,1.0,1.0,1.0,1.0,1.0
+7,unseen,karışık,Hibrit (önerilen),1.0,0.5,1.0,1.0,1.0,1.0,1.0
+8,seen,düz,Sözlük,0.5333333333333333,0.0,0.5,0.16666666666666666,0.3333333333333333,0.8333333333333334,0.8333333333333334
+8,seen,düz,Normalizasyon + sözlük,0.5333333333333333,0.0,0.5,0.16666666666666666,0.3333333333333333,0.8333333333333334,0.8333333333333334
+8,seen,düz,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+8,seen,düz,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+8,seen,düz,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+8,seen,leet,Sözlük,0.09444444444444444,0.0,0.027777777777777776,0.0,0.0,0.4444444444444444,0.0
+8,seen,leet,Normalizasyon + sözlük,0.4305555555555556,0.0,0.4444444444444444,0.16666666666666666,0.2222222222222222,0.7083333333333334,0.6111111111111112
+8,seen,leet,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+8,seen,leet,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+8,seen,leet,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+8,seen,homoglif,Sözlük,0.09722222222222222,0.0,0.05555555555555555,0.0,0.013888888888888888,0.3611111111111111,0.05555555555555555
+8,seen,homoglif,Normalizasyon + sözlük,0.5333333333333333,0.0,0.5,0.16666666666666666,0.3333333333333333,0.8333333333333334,0.8333333333333334
+8,seen,homoglif,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+8,seen,homoglif,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+8,seen,homoglif,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+8,seen,sıfır genişlik,Sözlük,0.027777777777777776,0.0,0.027777777777777776,0.0,0.0,0.1111111111111111,0.0
+8,seen,sıfır genişlik,Normalizasyon + sözlük,0.5333333333333333,0.0,0.5,0.16666666666666666,0.3333333333333333,0.8333333333333334,0.8333333333333334
+8,seen,sıfır genişlik,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+8,seen,sıfır genişlik,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+8,seen,sıfır genişlik,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+8,seen,harf ayırma,Sözlük,0.18888888888888888,0.0,0.1527777777777778,0.027777777777777776,0.2361111111111111,0.3055555555555556,0.2222222222222222
+8,seen,harf ayırma,Normalizasyon + sözlük,0.38333333333333336,0.0,0.4305555555555556,0.09722222222222222,0.3333333333333333,0.5,0.5555555555555556
+8,seen,harf ayırma,Sınıflandırıcı (normalizasyonsuz),1.0,0.003472222222222222,1.0,1.0,1.0,1.0,1.0
+8,seen,harf ayırma,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+8,seen,harf ayırma,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+8,seen,aksansız,Sözlük,0.5333333333333333,0.0,0.5,0.16666666666666666,0.3333333333333333,0.8333333333333334,0.8333333333333334
+8,seen,aksansız,Normalizasyon + sözlük,0.5333333333333333,0.0,0.5,0.16666666666666666,0.3333333333333333,0.8333333333333334,0.8333333333333334
+8,seen,aksansız,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+8,seen,aksansız,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+8,seen,aksansız,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+8,seen,karışık,Sözlük,0.03333333333333333,0.0,0.0,0.0,0.0,0.16666666666666666,0.0
+8,seen,karışık,Normalizasyon + sözlük,0.49166666666666664,0.0,0.4583333333333333,0.16666666666666666,0.2916666666666667,0.7777777777777778,0.7638888888888888
+8,seen,karışık,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+8,seen,karışık,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+8,seen,karışık,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+8,unseen,düz,Sözlük,0.4,0.0,0.5,0.5,0.5,0.0,0.5
+8,unseen,düz,Normalizasyon + sözlük,0.4,0.0,0.5,0.5,0.5,0.0,0.5
+8,unseen,düz,Sınıflandırıcı (normalizasyonsuz),0.8,0.38333333333333336,1.0,1.0,1.0,0.5,0.5
+8,unseen,düz,Normalizasyon + sınıflandırıcı,0.9,0.3,1.0,1.0,1.0,0.5,1.0
+8,unseen,düz,Hibrit (önerilen),0.9,0.3,1.0,1.0,1.0,0.5,1.0
+8,unseen,leet,Sözlük,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+8,unseen,leet,Normalizasyon + sözlük,0.4,0.0,0.5,0.5,0.5,0.0,0.5
+8,unseen,leet,Sınıflandırıcı (normalizasyonsuz),0.8416666666666667,0.4,1.0,1.0,1.0,0.5833333333333334,0.625
+8,unseen,leet,Normalizasyon + sınıflandırıcı,0.9,0.3,1.0,1.0,1.0,0.5,1.0
+8,unseen,leet,Hibrit (önerilen),0.9,0.3,1.0,1.0,1.0,0.5,1.0
+8,unseen,homoglif,Sözlük,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+8,unseen,homoglif,Normalizasyon + sözlük,0.4,0.0,0.5,0.5,0.5,0.0,0.5
+8,unseen,homoglif,Sınıflandırıcı (normalizasyonsuz),0.85,0.38333333333333336,1.0,1.0,1.0,0.5833333333333334,0.6666666666666666
+8,unseen,homoglif,Normalizasyon + sınıflandırıcı,0.9,0.3,1.0,1.0,1.0,0.5,1.0
+8,unseen,homoglif,Hibrit (önerilen),0.9,0.3,1.0,1.0,1.0,0.5,1.0
+8,unseen,sıfır genişlik,Sözlük,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+8,unseen,sıfır genişlik,Normalizasyon + sözlük,0.4,0.0,0.5,0.5,0.5,0.0,0.5
+8,unseen,sıfır genişlik,Sınıflandırıcı (normalizasyonsuz),0.825,0.4,1.0,1.0,1.0,0.5833333333333334,0.5416666666666666
+8,unseen,sıfır genişlik,Normalizasyon + sınıflandırıcı,0.9,0.3,1.0,1.0,1.0,0.5,1.0
+8,unseen,sıfır genişlik,Hibrit (önerilen),0.9,0.3,1.0,1.0,1.0,0.5,1.0
+8,unseen,harf ayırma,Sözlük,0.058333333333333334,0.0,0.041666666666666664,0.0,0.041666666666666664,0.0,0.20833333333333334
+8,unseen,harf ayırma,Normalizasyon + sözlük,0.30833333333333335,0.0,0.375,0.16666666666666666,0.5,0.0,0.5
+8,unseen,harf ayırma,Sınıflandırıcı (normalizasyonsuz),0.7666666666666667,0.4083333333333333,1.0,0.8333333333333334,1.0,0.2916666666666667,0.7083333333333334
+8,unseen,harf ayırma,Normalizasyon + sınıflandırıcı,0.8916666666666667,0.36666666666666664,1.0,1.0,1.0,0.5,0.9583333333333334
+8,unseen,harf ayırma,Hibrit (önerilen),0.9,0.36666666666666664,1.0,1.0,1.0,0.5,1.0
+8,unseen,aksansız,Sözlük,0.4,0.0,0.5,0.5,0.5,0.0,0.5
+8,unseen,aksansız,Normalizasyon + sözlük,0.4,0.0,0.5,0.5,0.5,0.0,0.5
+8,unseen,aksansız,Sınıflandırıcı (normalizasyonsuz),0.8,0.38333333333333336,1.0,1.0,1.0,0.5,0.5
+8,unseen,aksansız,Normalizasyon + sınıflandırıcı,0.9,0.3,1.0,1.0,1.0,0.5,1.0
+8,unseen,aksansız,Hibrit (önerilen),0.9,0.3,1.0,1.0,1.0,0.5,1.0
+8,unseen,karışık,Sözlük,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+8,unseen,karışık,Normalizasyon + sözlük,0.4,0.0,0.5,0.5,0.5,0.0,0.5
+8,unseen,karışık,Sınıflandırıcı (normalizasyonsuz),0.825,0.39166666666666666,1.0,1.0,1.0,0.625,0.5
+8,unseen,karışık,Normalizasyon + sınıflandırıcı,0.9,0.3,1.0,1.0,1.0,0.5,1.0
+8,unseen,karışık,Hibrit (önerilen),0.9,0.3,1.0,1.0,1.0,0.5,1.0
+9,seen,düz,Sözlük,0.5,0.0,0.5,0.3333333333333333,0.16666666666666666,0.6666666666666666,0.8333333333333334
+9,seen,düz,Normalizasyon + sözlük,0.5,0.0,0.5,0.3333333333333333,0.16666666666666666,0.6666666666666666,0.8333333333333334
+9,seen,düz,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+9,seen,düz,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+9,seen,düz,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+9,seen,leet,Sözlük,0.08055555555555556,0.0,0.0,0.0,0.0,0.4027777777777778,0.0
+9,seen,leet,Normalizasyon + sözlük,0.4222222222222222,0.0,0.4305555555555556,0.3333333333333333,0.08333333333333333,0.5,0.7638888888888888
+9,seen,leet,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+9,seen,leet,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+9,seen,leet,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+9,seen,homoglif,Sözlük,0.041666666666666664,0.0,0.013888888888888888,0.0,0.0,0.18055555555555555,0.013888888888888888
+9,seen,homoglif,Normalizasyon + sözlük,0.5,0.0,0.5,0.3333333333333333,0.16666666666666666,0.6666666666666666,0.8333333333333334
+9,seen,homoglif,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+9,seen,homoglif,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+9,seen,homoglif,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+9,seen,sıfır genişlik,Sözlük,0.030555555555555555,0.0,0.0,0.0,0.0,0.1527777777777778,0.0
+9,seen,sıfır genişlik,Normalizasyon + sözlük,0.5,0.0,0.5,0.3333333333333333,0.16666666666666666,0.6666666666666666,0.8333333333333334
+9,seen,sıfır genişlik,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+9,seen,sıfır genişlik,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+9,seen,sıfır genişlik,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+9,seen,harf ayırma,Sözlük,0.1361111111111111,0.0,0.06944444444444445,0.0,0.16666666666666666,0.2777777777777778,0.16666666666666666
+9,seen,harf ayırma,Normalizasyon + sözlük,0.3972222222222222,0.0,0.4583333333333333,0.16666666666666666,0.16666666666666666,0.4583333333333333,0.7361111111111112
+9,seen,harf ayırma,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+9,seen,harf ayırma,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+9,seen,harf ayırma,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+9,seen,aksansız,Sözlük,0.5,0.0,0.5,0.3333333333333333,0.16666666666666666,0.6666666666666666,0.8333333333333334
+9,seen,aksansız,Normalizasyon + sözlük,0.5,0.0,0.5,0.3333333333333333,0.16666666666666666,0.6666666666666666,0.8333333333333334
+9,seen,aksansız,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+9,seen,aksansız,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+9,seen,aksansız,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+9,seen,karışık,Sözlük,0.027777777777777776,0.0,0.0,0.0,0.0,0.1388888888888889,0.0
+9,seen,karışık,Normalizasyon + sözlük,0.4638888888888889,0.0,0.4583333333333333,0.3333333333333333,0.125,0.6388888888888888,0.7638888888888888
+9,seen,karışık,Sınıflandırıcı (normalizasyonsuz),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+9,seen,karışık,Normalizasyon + sınıflandırıcı,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+9,seen,karışık,Hibrit (önerilen),1.0,0.0,1.0,1.0,1.0,1.0,1.0
+9,unseen,düz,Sözlük,0.5,0.0,0.5,0.0,1.0,0.5,0.5
+9,unseen,düz,Normalizasyon + sözlük,0.5,0.0,0.5,0.0,1.0,0.5,0.5
+9,unseen,düz,Sınıflandırıcı (normalizasyonsuz),1.0,0.2,1.0,1.0,1.0,1.0,1.0
+9,unseen,düz,Normalizasyon + sınıflandırıcı,1.0,0.3,1.0,1.0,1.0,1.0,1.0
+9,unseen,düz,Hibrit (önerilen),1.0,0.3,1.0,1.0,1.0,1.0,1.0
+9,unseen,leet,Sözlük,0.03333333333333333,0.0,0.041666666666666664,0.0,0.0,0.125,0.0
+9,unseen,leet,Normalizasyon + sözlük,0.48333333333333334,0.0,0.5,0.0,1.0,0.5,0.4166666666666667
+9,unseen,leet,Sınıflandırıcı (normalizasyonsuz),0.9916666666666667,0.26666666666666666,1.0,1.0,1.0,0.9583333333333334,1.0
+9,unseen,leet,Normalizasyon + sınıflandırıcı,1.0,0.2833333333333333,1.0,1.0,1.0,1.0,1.0
+9,unseen,leet,Hibrit (önerilen),1.0,0.2833333333333333,1.0,1.0,1.0,1.0,1.0
+9,unseen,homoglif,Sözlük,0.06666666666666667,0.0,0.20833333333333334,0.0,0.0,0.125,0.0
+9,unseen,homoglif,Normalizasyon + sözlük,0.5,0.0,0.5,0.0,1.0,0.5,0.5
+9,unseen,homoglif,Sınıflandırıcı (normalizasyonsuz),1.0,0.24166666666666667,1.0,1.0,1.0,1.0,1.0
+9,unseen,homoglif,Normalizasyon + sınıflandırıcı,1.0,0.3,1.0,1.0,1.0,1.0,1.0
+9,unseen,homoglif,Hibrit (önerilen),1.0,0.3,1.0,1.0,1.0,1.0,1.0
+9,unseen,sıfır genişlik,Sözlük,0.008333333333333333,0.0,0.0,0.0,0.0,0.041666666666666664,0.0
+9,unseen,sıfır genişlik,Normalizasyon + sözlük,0.5,0.0,0.5,0.0,1.0,0.5,0.5
+9,unseen,sıfır genişlik,Sınıflandırıcı (normalizasyonsuz),0.9833333333333333,0.2833333333333333,1.0,1.0,1.0,0.9166666666666666,1.0
+9,unseen,sıfır genişlik,Normalizasyon + sınıflandırıcı,1.0,0.3,1.0,1.0,1.0,1.0,1.0
+9,unseen,sıfır genişlik,Hibrit (önerilen),1.0,0.3,1.0,1.0,1.0,1.0,1.0
+9,unseen,harf ayırma,Sözlük,0.2,0.0,0.20833333333333334,0.0,0.4166666666666667,0.20833333333333334,0.16666666666666666
+9,unseen,harf ayırma,Normalizasyon + sözlük,0.4,0.0,0.375,0.0,1.0,0.20833333333333334,0.4166666666666667
+9,unseen,harf ayırma,Sınıflandırıcı (normalizasyonsuz),0.9333333333333333,0.375,0.9583333333333334,1.0,1.0,0.7083333333333334,1.0
+9,unseen,harf ayırma,Normalizasyon + sınıflandırıcı,1.0,0.2833333333333333,1.0,1.0,1.0,1.0,1.0
+9,unseen,harf ayırma,Hibrit (önerilen),1.0,0.2833333333333333,1.0,1.0,1.0,1.0,1.0
+9,unseen,aksansız,Sözlük,0.5,0.0,0.5,0.0,1.0,0.5,0.5
+9,unseen,aksansız,Normalizasyon + sözlük,0.5,0.0,0.5,0.0,1.0,0.5,0.5
+9,unseen,aksansız,Sınıflandırıcı (normalizasyonsuz),1.0,0.2,1.0,1.0,1.0,1.0,1.0
+9,unseen,aksansız,Normalizasyon + sınıflandırıcı,1.0,0.3,1.0,1.0,1.0,1.0,1.0
+9,unseen,aksansız,Hibrit (önerilen),1.0,0.3,1.0,1.0,1.0,1.0,1.0
+9,unseen,karışık,Sözlük,0.03333333333333333,0.0,0.041666666666666664,0.0,0.0,0.125,0.0
+9,unseen,karışık,Normalizasyon + sözlük,0.5,0.0,0.5,0.0,1.0,0.5,0.5
+9,unseen,karışık,Sınıflandırıcı (normalizasyonsuz),0.975,0.225,1.0,1.0,1.0,0.875,1.0
+9,unseen,karışık,Normalizasyon + sınıflandırıcı,1.0,0.3,1.0,1.0,1.0,1.0,1.0
+9,unseen,karışık,Hibrit (önerilen),1.0,0.3,1.0,1.0,1.0,1.0,1.0

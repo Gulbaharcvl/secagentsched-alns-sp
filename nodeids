@@ -1,0 +1,9 @@
+[
+  "tests/test_all.py::test_alns_not_worse_than_cw_and_matches_exact",
+  "tests/test_all.py::test_detector_basic",
+  "tests/test_all.py::test_detour_longer_than_straight",
+  "tests/test_all.py::test_normalize",
+  "tests/test_all.py::test_signature_and_chain",
+  "tests/test_all.py::test_solvers_feasible_and_consistent_with_verifier",
+  "tests/test_all.py::test_verifier_catches_violations"
+]
